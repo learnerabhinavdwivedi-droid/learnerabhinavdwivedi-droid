@@ -1,9 +1,21 @@
 <div align="center">
+  <img src="assets/eclipse-banner.gif" width="100%" alt="Abhinav Dwivedi: full-stack, open source, Bitcoin and Nostr" />
+</div>
 
-# Hi, I'm Abhinav Dwivedi 👋
+<img align="right" width="28%" src="https://github.com/user-attachments/assets/72bc4b46-063b-4d3a-b7e5-07031d1b44da" alt="" />
 
-**Full-stack developer (TypeScript · React · Next.js · Node) and open-source contributor in the Bitcoin and Nostr ecosystem.**<br>
-B.Tech CSE student in Lucknow, India · working toward Summer of Bitcoin, GSoC, C4GT and LFX in 2027
+### Hi, I'm Abhinav 👋
+
+Full-stack developer (**TypeScript · React · Next.js · Node**) from Lucknow, India. I contribute to Bitcoin and Nostr open source and fix bugs I find by reading the code.
+
+- 🌱 **10 PRs merged upstream** since 28 Nov 2026: Shopstr, nostream, Jam
+- 🐞 **7 bugs found and reported** in Shopstr, each fixed with a test
+- 🔭 Working toward **Summer of Bitcoin, GSoC, C4GT and LFX** in 2027
+- 🎓 B.Tech CSE, DSMNRU Lucknow
+
+<br clear="right" />
+
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abhinavdvd.cv-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinavdvd.cv) [![Open source](https://img.shields.io/badge/Open_source-full_list-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://abhinavdvd.cv/open-source) [![Resume](https://img.shields.io/badge/Resume-PDF-d14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://abhinavdvd.cv/AbhinavDwivedi.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-dwivedi-b074a136a) [![X](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abhinav_dvd)
 
@@ -76,7 +88,7 @@ I pick an issue, reproduce it, write a test that fails without the fix, fix it, 
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,fastapi,tailwind,postgres,mongodb,jest,githubactions,rust&perline=14" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Express, FastAPI, Tailwind, PostgreSQL, MongoDB, Jest, GitHub Actions, Rust" />
-</p>
+</div>
 
 **Bitcoin & Nostr:** Lightning invoices · Cashu ecash (NUTs) · Nostr events and NIPs · **Testing:** Jest · Vitest · React Testing Library · pytest · **Learning:** Rust
 
