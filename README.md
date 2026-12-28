@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/eclipse-banner.gif" width="100%" alt="Abhinav Dwivedi: full-stack, open source, Bitcoin and Nostr" />
+  <img src="assets/eclipse-banner.gif" width="100%" alt="Abhinav  Dwivedi: full-stack, open source, Bitcoin" />
 </div>
 
 <img align="right" width="28%" src="https://github.com/user-attachments/assets/72bc4b46-063b-4d3a-b7e5-07031d1b44da" alt="" />
